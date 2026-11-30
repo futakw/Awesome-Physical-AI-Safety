@@ -52487,5 +52487,377 @@
       ],
       "curation_status": "abstract-verified"
     }
+  },
+  {
+    "id": "arxiv-2611-37034",
+    "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+    "first_author": "Xiao",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.37034",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "proprioception",
+        "action-interface",
+        "execution-control"
+      ],
+      "mechanism": [
+        "execution-error"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "abstract-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-27",
+    "first_submission_source": "https://arxiv.org/abs/2611.37034",
+    "defense": {
+      "mechanism": [
+        "failure-recovery",
+        "runtime-monitoring"
+      ],
+      "defends_against": [
+        "execution-error"
+      ],
+      "curation_status": "abstract-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-37091",
+    "title": "Benchmarking Bimanual Occluded Grasping through State-Grounded Progress and Interaction Precision",
+    "first_author": "Liu",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.37091",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Failure Detection and Recovery",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "world-state",
+          "action-interface",
+          "execution-control",
+          "visual-perception"
+        ],
+        "mechanisms": [
+          "execution-error",
+          "distribution-shift"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-27",
+    "first_submission_source": "https://arxiv.org/abs/2611.37091"
+  },
+  {
+    "id": "arxiv-2611-37358",
+    "title": "On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs",
+    "first_author": "Strikou",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.37358",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Multimodal Perception and Physical Safeguards",
+    "scope": "autonomous-system",
+    "risks": [
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "visual-perception",
+        "execution-control"
+      ],
+      "mechanism": [],
+      "target": [
+        "robot-executor"
+      ],
+      "consequence": [
+        "collision"
+      ],
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-27",
+    "first_submission_source": "https://arxiv.org/abs/2611.37358",
+    "defense": {
+      "mechanism": [
+        "runtime-monitoring"
+      ],
+      "defends_against": [],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-37676",
+    "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+    "first_author": "Yoo",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.37676",
+    "code_url": null,
+    "section": "ood-generalization",
+    "subsection": "Reliability-Oriented Policy Refinement",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "adversarial",
+      "lifecycle": [
+        "training",
+        "inference"
+      ],
+      "surface": [
+        "visual-perception",
+        "world-state",
+        "task-planning"
+      ],
+      "mechanism": [
+        "environment-manipulation",
+        "distribution-shift"
+      ],
+      "target": [
+        "task-planner"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "abstract-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-27",
+    "first_submission_source": "https://arxiv.org/abs/2611.37676",
+    "defense": {
+      "mechanism": [
+        "adversarial-training"
+      ],
+      "defends_against": [
+        "environment-manipulation",
+        "distribution-shift"
+      ],
+      "curation_status": "abstract-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-37053",
+    "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+    "first_author": "Yang",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.37053",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Failure Detection and Recovery",
+    "scope": "embodied-agent",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "action-interface",
+          "world-state",
+          "task-planning"
+        ],
+        "mechanisms": [
+          "execution-error",
+          "uncertainty-miscalibration"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-27",
+    "first_submission_source": "https://arxiv.org/abs/2611.37053"
+  },
+  {
+    "id": "arxiv-2611-37955",
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "first_author": "Li",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.37955",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Uncertainty, Abstention, and Human Oversight",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "world-state",
+        "user-instruction",
+        "task-planning"
+      ],
+      "mechanism": [
+        "instruction-ambiguity",
+        "planning-error"
+      ],
+      "target": [
+        "task-planner"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "abstract-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-27",
+    "first_submission_source": "https://arxiv.org/abs/2611.37955",
+    "defense": {
+      "mechanism": [
+        "runtime-monitoring"
+      ],
+      "defends_against": [
+        "instruction-ambiguity",
+        "planning-error"
+      ],
+      "curation_status": "abstract-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-31715",
+    "title": "Weight-Space Programming for Targeted Repair of Robot Foundation Models",
+    "first_author": "Coelho",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.31715",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Representation Steering and Inference-Time Defense",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "action-interface",
+        "execution-control"
+      ],
+      "mechanism": [
+        "execution-error"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "abstract-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-11-24",
+    "first_submission_source": "https://arxiv.org/abs/2611.31715",
+    "defense": {
+      "mechanism": [],
+      "defends_against": [
+        "execution-error"
+      ],
+      "curation_status": "abstract-verified"
+    }
+  },
+  {
+    "id": "arxiv-2607-27933",
+    "title": "The Geometry of Flow-Matching Uncertainty: A Cost-free Uncertainty Proxy and Its Application in Flow-based VLA Failure Detection",
+    "first_author": "Rao",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2607.27933",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "visual-perception",
+        "action-interface"
+      ],
+      "mechanism": [
+        "distribution-shift"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-11-30",
+    "first_submission_date": "2026-07-30",
+    "first_submission_source": "https://arxiv.org/abs/2607.27933",
+    "defense": {
+      "mechanism": [
+        "runtime-monitoring"
+      ],
+      "defends_against": [
+        "distribution-shift"
+      ],
+      "curation_status": "paper-verified"
+    }
   }
 ]

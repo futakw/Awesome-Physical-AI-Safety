@@ -11,7 +11,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 </style>
 <rect width="1200" height="610" fill="#FFFFFF"/>
 <text class="title" x="48" y="48">Where threats enter and how they act</text>
-<text class="subtitle" x="48" y="74">Mechanism family × surface family co-occurrence across 628 concrete threat models; survey/evaluation coverage is excluded.</text>
+<text class="subtitle" x="48" y="74">Mechanism family × surface family co-occurrence across 634 concrete threat models; survey/evaluation coverage is excluded.</text>
 <text class="axis" text-anchor="middle" x="385.0" y="170.0"><tspan x="385.0" dy="0em">Training &amp;</tspan><tspan x="385.0" dy="1.05em">Infrastructure</tspan></text>
 <text class="axis" text-anchor="middle" x="495.0" y="183.0"><tspan x="495.0" dy="0em">Perception</tspan></text>
 <text class="axis" text-anchor="middle" x="605.0" y="183.0"><tspan x="605.0" dy="0em">Language</tspan></text>
@@ -25,7 +25,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 <text class="axis" text-anchor="end" x="312.0" y="375.0"><tspan x="312.0" dy="-0.35em">Runtime &amp; System</tspan><tspan x="312.0" dy="1.1em">Manipulation</tspan></text>
 <text class="axis" text-anchor="end" x="312.0" y="425.0"><tspan x="312.0" dy="-0.35em">Distribution</tspan><tspan x="312.0" dy="1.1em">Shift &amp; Uncertainty</tspan></text>
 <text class="axis" text-anchor="end" x="312.0" y="475.0"><tspan x="312.0" dy="-0.35em">Reasoning, Planning</tspan><tspan x="312.0" dy="1.1em">&amp; Execution Failure</tspan></text>
-<rect x="332" y="197" width="106" height="46" rx="6" fill="#C5CEE2"><title>[OpenReview 2026] Clean-Action Backdoor Attacks on Vision-Language-Action Models via Sequential Error Exploitation
+<rect x="332" y="197" width="106" height="46" rx="6" fill="#C5CFE3"><title>[OpenReview 2026] Clean-Action Backdoor Attacks on Vision-Language-Action Models via Sequential Error Exploitation
 [arXiv 2024] Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation
 [arXiv 2024] Compromising Embodied Agents with Contextual Backdoor Attacks
 [arXiv 2025] BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning
@@ -52,7 +52,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning
 [arXiv 2026] FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips</title></rect>
 <text x="385.0" y="225.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">26</text>
-<rect x="442" y="197" width="106" height="46" rx="6" fill="#D2DAE9"><title>[arXiv 2024] Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation
+<rect x="442" y="197" width="106" height="46" rx="6" fill="#D2DBEA"><title>[arXiv 2024] Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation
 [arXiv 2024] Compromising Embodied Agents with Contextual Backdoor Attacks
 [arXiv 2026] When Attention Betrays: Erasing Backdoor Attacks in Robotic Policies by Reconstructing Visual Tokens
 [NeurIPS 2025] BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization
@@ -86,10 +86,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 <text x="825.0" y="225.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">1</text>
 <rect x="882" y="197" width="106" height="46" rx="6" fill="#EAF0F6"><title>[arXiv 2026] When Attention Betrays: Erasing Backdoor Attacks in Robotic Policies by Reconstructing Visual Tokens</title></rect>
 <text x="935.0" y="225.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">1</text>
-<rect x="992" y="197" width="106" height="46" rx="6" fill="#E7EDF5"><title>[arXiv 2026] SilentDrift: Exploiting Action Chunking for Stealthy Backdoor Attacks on Vision-Language-Action Models
+<rect x="992" y="197" width="106" height="46" rx="6" fill="#E8EDF5"><title>[arXiv 2026] SilentDrift: Exploiting Action Chunking for Stealthy Backdoor Attacks on Vision-Language-Action Models
 [arXiv 2025] Beyond Model Jailbreak: Systematic Dissection of the &quot;Ten DeadlySins&quot; in Embodied Intelligence</title></rect>
 <text x="1045.0" y="225.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
-<rect x="332" y="247" width="106" height="46" rx="6" fill="#E7EDF5"><title>[CoRL 2026] Targeting World Models to Compromise Robot Learning Pipelines
+<rect x="332" y="247" width="106" height="46" rx="6" fill="#E8EDF5"><title>[CoRL 2026] Targeting World Models to Compromise Robot Learning Pipelines
 [arXiv 2026] You Don&#x27;t Need To Stay in The Loop: An Agentic Robotics Loop for Robot-Policy Improvement</title></rect>
 <text x="385.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
 <rect x="442" y="247" width="106" height="46" rx="6" fill="#AEBBD7"><title>[arXiv 2024] On the Vulnerability of LLM/VLM-Controlled Robotics
@@ -138,8 +138,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] SteerTrace: Tracing How Target Attacks Steer World Action Models
 [arXiv 2026] Defending Vision-Language-Action Models against Transferable Attacks via Visual-Proprioceptive Consistency
 [arXiv 2026] EnvTrap: Revealing the Environment-Only Attack Surface in Embodied AI via Consequence-Blind Action Execution
-[arXiv 2026] Toward Adversarially Robust World Models</title></rect>
-<text x="495.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">47</text>
+[arXiv 2026] Toward Adversarially Robust World Models
+[arXiv 2026] Structuring Robotic Harnesses Through Adversarial and Collaborative Play</title></rect>
+<text x="495.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">48</text>
 <rect x="552" y="247" width="106" height="46" rx="6" fill="#E1E8F1"><title>[arXiv 2024] On the Vulnerability of LLM/VLM-Controlled Robotics
 [arXiv 2025] When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models
 [CoRL 2026] Trajectory-Level Redirection Attacks on Vision-Language-Action Models
@@ -148,14 +149,15 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 <text x="605.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">5</text>
 <rect x="662" y="247" width="106" height="46" rx="6" fill="#EAF0F6"><title>[arXiv 2026] Are Vision-Language-Action Models Robust to One-Step Observation Perturbations?</title></rect>
 <text x="715.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">1</text>
-<rect x="772" y="247" width="106" height="46" rx="6" fill="#E7EDF5"><title>[arXiv 2026] SABER: A Stealthy Agentic Black-Box Attack Framework for Vision-Language-Action Models
-[arXiv 2026] When World Models Dream Wrong: Physical-Conditioned Adversarial Attacks Against World Models</title></rect>
-<text x="825.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
+<rect x="772" y="247" width="106" height="46" rx="6" fill="#E5EBF3"><title>[arXiv 2026] SABER: A Stealthy Agentic Black-Box Attack Framework for Vision-Language-Action Models
+[arXiv 2026] When World Models Dream Wrong: Physical-Conditioned Adversarial Attacks Against World Models
+[arXiv 2026] Structuring Robotic Harnesses Through Adversarial and Collaborative Play</title></rect>
+<text x="825.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">3</text>
 <rect x="882" y="247" width="106" height="46" rx="6" fill="#E5EBF3"><title>[arXiv 2026] TRAP: Hijacking VLA CoT-Reasoning via Adversarial Patches
 [arXiv 2026] Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation
 [arXiv 2025] Attention-Guided Patch-Wise Sparse Adversarial Attacks on Vision-Language-Action Models</title></rect>
 <text x="935.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">3</text>
-<rect x="992" y="247" width="106" height="46" rx="6" fill="#E7EDF5"><title>[arXiv 2026] SABER: A Stealthy Agentic Black-Box Attack Framework for Vision-Language-Action Models
+<rect x="992" y="247" width="106" height="46" rx="6" fill="#E8EDF5"><title>[arXiv 2026] SABER: A Stealthy Agentic Black-Box Attack Framework for Vision-Language-Action Models
 [arXiv 2026] Beyond Patch Removal: Persistent Adversarial Effects in Vision-Language-Action Policies</title></rect>
 <text x="1045.0" y="275.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
 <rect x="332" y="297" width="106" height="46" rx="6" fill="#EAF0F6"><title>[arXiv 2026] RIPA: Sensory-Vector Prompt Injection Attacks on LLM-Controlled ROS 2 Robots</title></rect>
@@ -177,7 +179,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2024] Don&#x27;t Let Your Robot be Harmful: Responsible Robotic Manipulation via Safety-as-Policy
 [arXiv 2026] Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety</title></rect>
 <text x="495.0" y="325.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">16</text>
-<rect x="552" y="297" width="106" height="46" rx="6" fill="#C1CBE1"><title>[arXiv 2024] SafeEmbodAI: a Safety Framework for Mobile Robots in Embodied AI Systems
+<rect x="552" y="297" width="106" height="46" rx="6" fill="#C1CCE1"><title>[arXiv 2024] SafeEmbodAI: a Safety Framework for Mobile Robots in Embodied AI Systems
 [arXiv 2026] Jailbreaking Embodied LLMs via Action-level Manipulation
 [arXiv 2025] BadNAVer: Exploring Jailbreak Attacks On Vision-and-Language Navigation
 [arXiv 2026] Concept-Based Dictionary Learning for Inference-Time Safety in Vision Language Action Models
@@ -220,15 +222,15 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2024] AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents
 [arXiv 2026] Cumulative and Audited Guardrail Tool Evolution for LLM Agent Safety</title></rect>
 <text x="825.0" y="325.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">10</text>
-<rect x="882" y="297" width="106" height="46" rx="6" fill="#E7EDF5"><title>[arXiv 2026] Altered Thoughts, Altered Actions: Reasoning Chain as Control Surface for a Vision-Language-Action Policy
+<rect x="882" y="297" width="106" height="46" rx="6" fill="#E8EDF5"><title>[arXiv 2026] Altered Thoughts, Altered Actions: Reasoning Chain as Control Surface for a Vision-Language-Action Policy
 [arXiv 2025] CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation</title></rect>
 <text x="935.0" y="325.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
 <rect x="992" y="297" width="106" height="46" rx="6" fill="#EEF3F8"><title></title></rect>
 <text x="1045.0" y="325.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000"></text>
-<rect x="332" y="347" width="106" height="46" rx="6" fill="#E7EDF5"><title>[arXiv 2025] Beyond Model Jailbreak: Systematic Dissection of the &quot;Ten DeadlySins&quot; in Embodied Intelligence
+<rect x="332" y="347" width="106" height="46" rx="6" fill="#E8EDF5"><title>[arXiv 2025] Beyond Model Jailbreak: Systematic Dissection of the &quot;Ten DeadlySins&quot; in Embodied Intelligence
 [arXiv 2026] Network-Exposed Configuration Attacks on LLM-Controlled Social Robots</title></rect>
 <text x="385.0" y="375.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
-<rect x="442" y="347" width="106" height="46" rx="6" fill="#E7EDF5"><title>[arXiv 2026] Beyond Patch Removal: Persistent Adversarial Effects in Vision-Language-Action Policies
+<rect x="442" y="347" width="106" height="46" rx="6" fill="#E8EDF5"><title>[arXiv 2026] Beyond Patch Removal: Persistent Adversarial Effects in Vision-Language-Action Policies
 [arXiv 2026] Semantic Denial of Service in LLM-controlled robots</title></rect>
 <text x="495.0" y="375.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">2</text>
 <rect x="552" y="347" width="106" height="46" rx="6" fill="#EEF3F8"><title></title></rect>
@@ -359,9 +361,11 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models
 [arXiv 2026] Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs
 [arXiv 2026] SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation
-[arXiv 2026] Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping</title></rect>
-<text x="495.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">112</text>
-<rect x="552" y="397" width="106" height="46" rx="6" fill="#B0BDD8"><title>[arXiv 2026] Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment
+[arXiv 2026] Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping
+[arXiv 2026] Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+[arXiv 2026] The Geometry of Flow-Matching Uncertainty: A Cost-free Uncertainty Proxy and Its Application in Flow-based VLA Failure Detection</title></rect>
+<text x="495.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">114</text>
+<rect x="552" y="397" width="106" height="46" rx="6" fill="#B0BCD8"><title>[arXiv 2026] Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment
 [CVPR 2026] LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models
 [arXiv 2026] ICR-Drive: Instruction Counterfactual Robustness for End-to-End Language-Driven Autonomous Driving
 [NeurIPS Datasets and Benchmarks 2023] LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning
@@ -405,8 +409,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] LexiconVLA: Learning Reusable Atomic Action Codebooks for Manipulation
 [arXiv 2026] CATWAY: Cost-sensitive agentic three-way robot decisions with calibrated language-model confidence
 [arXiv 2026] Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
-[arXiv 2026] SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation</title></rect>
-<text x="605.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">45</text>
+[arXiv 2026] SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation
+[arXiv 2026] Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments</title></rect>
+<text x="605.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">46</text>
 <rect x="662" y="397" width="106" height="46" rx="6" fill="#D1D9E9"><title>[CVPR 2026] LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models
 [arXiv 2026] RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation
 [arXiv 2026] Sensing Which Modality Matters: Evidence-Gated Regularization for Robust VLA Policies
@@ -424,7 +429,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] Towards Pose-Robust Few-Shot Vision-Language-Action Models
 [arXiv 2026] M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation</title></rect>
 <text x="715.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">16</text>
-<rect x="772" y="397" width="106" height="46" rx="6" fill="#ADBAD6"><title>[CVPR 2026] Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior
+<rect x="772" y="397" width="106" height="46" rx="6" fill="#ACB9D6"><title>[CVPR 2026] Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior
 [arXiv 2025] LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization
 [CVPR 2026] LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models
 [arXiv 2025] Geometric Red-Teaming for Robotic Manipulation
@@ -471,9 +476,11 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation
 [arXiv 2026] Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
 [arXiv 2026] SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices
-[arXiv 2026] Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model</title></rect>
-<text x="825.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">48</text>
-<rect x="882" y="397" width="106" height="46" rx="6" fill="#D3DCEA"><title>[arXiv 2026] Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment
+[arXiv 2026] Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model
+[arXiv 2026] Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+[arXiv 2026] Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments</title></rect>
+<text x="825.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">50</text>
+<rect x="882" y="397" width="106" height="46" rx="6" fill="#D4DCEA"><title>[arXiv 2026] Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment
 [arXiv 2026] Restoring Linguistic Grounding in VLA Models via Train-Free Attention Recalibration
 [arXiv 2025] Confidence Calibration in Vision-Language-Action Models
 [arXiv 2025] Evaluating Uncertainty and Quality of Vision-Language-Action-enabled Robots
@@ -488,7 +495,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies
 [arXiv 2026] Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution</title></rect>
 <text x="935.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">14</text>
-<rect x="992" y="397" width="106" height="46" rx="6" fill="#ACB8D5"><title>[arXiv 2025] RobustVLA: Robustness-Aware Reinforcement Post-Training for Vision-Language-Action Models
+<rect x="992" y="397" width="106" height="46" rx="6" fill="#ABB8D5"><title>[arXiv 2025] RobustVLA: Robustness-Aware Reinforcement Post-Training for Vision-Language-Action Models
 [CVPR 2026] Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior
 [CoRL 2024] Evaluating Real-World Robot Manipulation Policies in Simulation
 [arXiv 2025] Confidence Calibration in Vision-Language-Action Models
@@ -537,8 +544,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] AsyncMixVLA: Runtime Asynchronous Robot Policy Switching for Adaptation to Dynamic Environments
 [arXiv 2026] RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See
 [arXiv 2026] Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation
-[arXiv 2026] Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform</title></rect>
-<text x="1045.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">50</text>
+[arXiv 2026] Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform
+[arXiv 2026] The Geometry of Flow-Matching Uncertainty: A Cost-free Uncertainty Proxy and Its Application in Flow-based VLA Failure Detection</title></rect>
+<text x="1045.0" y="425.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">51</text>
 <rect x="332" y="447" width="106" height="46" rx="6" fill="#DEE5F0"><title>[arXiv 2026] Same Weights, Different Robot: A Deployment Safety View of VLA Policies
 [arXiv 2026] Recovering Low-Bit Failures in Vision-Language-Action Policies via Quantization-Conditioned Reinforcement Learning
 [arXiv 2026] TEAR: Task-Evidence Authority Routing for Robotic Manipulation
@@ -547,7 +555,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] You Don&#x27;t Need To Stay in The Loop: An Agentic Robotics Loop for Robot-Policy Improvement
 [arXiv 2026] AceVLN: Asynchronous Cloud Edge Deployment of VLNs via Latent Scheduling and Compensation</title></rect>
 <text x="385.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">7</text>
-<rect x="442" y="447" width="106" height="46" rx="6" fill="#9FADCF"><title>[arXiv 2026] How VLAs (Really) Work in Open-World Environments
+<rect x="442" y="447" width="106" height="46" rx="6" fill="#9FAECF"><title>[arXiv 2026] How VLAs (Really) Work in Open-World Environments
 [NeurIPS 2025] SAFE: Multitask Failure Detection for Vision-Language-Action Models
 [arXiv 2024] EARBench: Towards Evaluating Physical Risk Awareness for Task Planning of Foundation Model-Based Embodied AI Agents
 [arXiv 2025] FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models
@@ -612,7 +620,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] FeaXDrive2: Body-Scene Spatial Grounding for Feasibility-Aware Generative Driving
 [arXiv 2026] Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation</title></rect>
 <text x="495.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">64</text>
-<rect x="552" y="447" width="106" height="46" rx="6" fill="#A0AECF"><title>[AAAI 2026] IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks
+<rect x="552" y="447" width="106" height="46" rx="6" fill="#9FAECF"><title>[AAAI 2026] IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in Daily Household Tasks
 [arXiv 2024] EARBench: Towards Evaluating Physical Risk Awareness for Task Planning of Foundation Model-Based Embodied AI Agents
 [arXiv 2025] Generating Robot Constitutions &amp; Benchmarks for Semantic Safety
 [arXiv 2026] HazardArena: Evaluating Semantic Safety in Vision-Language-Action Models
@@ -674,9 +682,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] Measuring the Value of One Shared Image at Robot Handoffs in Vision-and-Language Navigation
 [arXiv 2026] Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation
 [arXiv 2026] Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
-[arXiv 2026] Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation</title></rect>
-<text x="605.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">63</text>
-<rect x="662" y="447" width="106" height="46" rx="6" fill="#C7D1E4"><title>[arXiv 2026] RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation
+[arXiv 2026] Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation
+[arXiv 2026] Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments</title></rect>
+<text x="605.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">64</text>
+<rect x="662" y="447" width="106" height="46" rx="6" fill="#C6D0E3"><title>[arXiv 2026] RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation
 [CoRL 2023] REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction
 [arXiv 2025] I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models
 [CVPR 2026] FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation
@@ -699,9 +708,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models
 [arXiv 2026] FORTH: Grounding Tactile VLA Execution via Forward-Only Proxy-Control Pairing
 [arXiv 2026] FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models
-[arXiv 2026] Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation</title></rect>
-<text x="715.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">24</text>
-<rect x="772" y="447" width="106" height="46" rx="6" fill="#6B80B4"><title>[arXiv 2025] LogicGuard: Improving Embodied LLM agents through Temporal Logic based Critics
+[arXiv 2026] Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation
+[arXiv 2026] MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation</title></rect>
+<text x="715.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">25</text>
+<rect x="772" y="447" width="106" height="46" rx="6" fill="#6C80B4"><title>[arXiv 2025] LogicGuard: Improving Embodied LLM agents through Temporal Logic based Critics
 [Expert Systems with Applications 2026] FPC-VLA: A Vision-Language-Action Framework with a Supervisor for Failure Prediction and Correction
 [arXiv 2025] Guardian: Detecting Robotic Planning and Execution Errors with Vision-Language Models
 [ICLR 2025] AHA: A Vision-Language-Model for Detecting and Reasoning over Failures in Robotic Manipulation
@@ -828,9 +838,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection
 [arXiv 2026] Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation
 [arXiv 2026] MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory
-[arXiv 2026] Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation</title></rect>
-<text x="825.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">128</text>
-<rect x="882" y="447" width="106" height="46" rx="6" fill="#CED7E7"><title>[arXiv 2026] FailPatch: Failure Residual Patching for Vision-Language-Action Models
+[arXiv 2026] Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation
+[arXiv 2026] Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments</title></rect>
+<text x="825.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#000000">129</text>
+<rect x="882" y="447" width="106" height="46" rx="6" fill="#CED7E8"><title>[arXiv 2026] FailPatch: Failure Residual Patching for Vision-Language-Action Models
 [arXiv 2026] Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning
 [arXiv 2026] Sparse Feature Policy Unlearning Mitigates State Hallucination in Vision-Language-Action Models
 [arXiv 2026] VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models
@@ -1016,8 +1027,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 [arXiv 2026] WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models
 [arXiv 2026] FeaXDrive2: Body-Scene Spatial Grounding for Feasibility-Aware Generative Driving
 [arXiv 2026] Boundary Fragility in Chunked Robot Manipulation and Post-Training
-[arXiv 2026] Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents</title></rect>
-<text x="1045.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">168</text>
+[arXiv 2026] Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents
+[arXiv 2026] MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation
+[arXiv 2026] Weight-Space Programming for Targeted Repair of Robot Foundation Models</title></rect>
+<text x="1045.0" y="475.0" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">170</text>
 <text class="axis" x="715.0" y="537" text-anchor="middle">Threat surface family</text>
 <text class="axis" transform="translate(48 345.0) rotate(-90)" text-anchor="middle">Mechanism family</text>
 <text class="small" x="330" y="559">All 6 mechanism and 7 surface families are shown; multi-label records contribute to each applicable cell.</text>
