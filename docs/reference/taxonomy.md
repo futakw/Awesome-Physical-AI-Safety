@@ -276,7 +276,6 @@ Surveys and broad benchmarks should not be assigned an invented single target or
   "coverage": {
     "lifecycles": ["training", "inference", "system"],
     "mechanisms": ["multiple"],
-    "curation_status": "abstract-verified",
     "surfaces": [
       "model-supply-chain",
       "user-instruction",
@@ -292,8 +291,10 @@ Surveys and broad benchmarks should not be assigned an invented single target or
       "middleware-network",
       "multi-agent-communication",
       "execution-control"
-    ]
-  }
+    ],
+    "consequences": []
+  },
+  "curation_status": "abstract-verified"
 }
 ```
 
