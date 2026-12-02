@@ -53574,5 +53574,266 @@
       ],
       "curation_status": "paper-verified"
     }
+  },
+  {
+    "id": "arxiv-2611-39429",
+    "title": "Decodable Targets but Incorrect Actions: Improving Sequencing Generalization of a VLA Policy with Sharpness-Aware Fine-Tuning",
+    "first_author": "An",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.39429",
+    "code_url": null,
+    "section": "ood-generalization",
+    "subsection": "Action and Spatial Generalization",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "lifecycle": [
+        "training",
+        "inference"
+      ],
+      "surface": [
+        "user-instruction"
+      ],
+      "mechanism": [
+        "distribution-shift"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-01",
+    "first_submission_date": "2026-11-29",
+    "first_submission_source": "https://arxiv.org/abs/2611.39429",
+    "defense": {
+      "mechanism": [
+        "robust-finetuning"
+      ],
+      "defends_against": [
+        "distribution-shift"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-39445",
+    "title": "Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard",
+    "first_author": "Jiang",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.39445",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Evaluation Infrastructure",
+    "scope": "vla",
+    "risks": [
+      "task-reliability",
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "execution-control"
+        ],
+        "mechanisms": [],
+        "consequences": []
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-01",
+    "first_submission_date": "2026-11-29",
+    "first_submission_source": "https://arxiv.org/abs/2611.39445"
+  },
+  {
+    "id": "arxiv-2611-39480",
+    "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
+    "first_author": "Chen",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.39480",
+    "code_url": null,
+    "section": "ood-generalization",
+    "subsection": "Language and Instruction Generalization",
+    "scope": "robot-policy",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "lifecycle": [
+        "training",
+        "inference"
+      ],
+      "surface": [
+        "user-instruction"
+      ],
+      "mechanism": [
+        "distribution-shift"
+      ],
+      "target": [
+        "action-generation"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-01",
+    "first_submission_date": "2026-11-29",
+    "first_submission_source": "https://arxiv.org/abs/2611.39480",
+    "defense": {
+      "mechanism": [
+        "robust-finetuning"
+      ],
+      "defends_against": [
+        "distribution-shift"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-39507",
+    "title": "KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks",
+    "first_author": "Lu",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.39507",
+    "code_url": "https://kl-research.github.io/kitchenvlm/",
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "llm-robot",
+    "risks": [],
+    "threat_model": {
+      "kind": "system-failure",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "task-planning",
+        "action-interface"
+      ],
+      "mechanism": [
+        "planning-error"
+      ],
+      "target": [
+        "task-planner"
+      ],
+      "consequence": [
+        "task-failure"
+      ],
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-01",
+    "first_submission_date": "2026-11-29",
+    "first_submission_source": "https://arxiv.org/abs/2611.39507",
+    "defense": {
+      "mechanism": [
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "planning-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-39553",
+    "title": "AWAM-0: Agentic World Action Model for Embodied Intelligence",
+    "first_author": "Song",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.39553",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "task-planning",
+        "world-state"
+      ],
+      "mechanism": [
+        "planning-error"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure",
+        "recovery-failure"
+      ],
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-01",
+    "first_submission_date": "2026-11-29",
+    "first_submission_source": "https://arxiv.org/abs/2611.39553",
+    "defense": {
+      "mechanism": [
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "planning-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-39595",
+    "title": "How Far Can a Robot Agent Recursively Improve Its Own Harness?",
+    "first_author": "Yang",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.39595",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Task and Physical Safety",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability",
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "context-memory-retrieval",
+          "action-interface",
+          "execution-control"
+        ],
+        "mechanisms": [],
+        "consequences": []
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-01",
+    "first_submission_date": "2026-11-29",
+    "first_submission_source": "https://arxiv.org/abs/2611.39595"
   }
 ]
