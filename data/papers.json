@@ -54501,5 +54501,449 @@
       "defends_against": [],
       "curation_status": "paper-verified"
     }
+  },
+  {
+    "id": "arxiv-2611-41012",
+    "title": "UNMAKE: Language-Agent Planning over Structured World States for Adaptive Dual-arm Robotic Disassembly",
+    "first_author": "Das",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41012",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "world-state",
+        "execution-control"
+      ],
+      "mechanism": [
+        "execution-error"
+      ],
+      "target": [
+        "task-planner"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41012",
+    "defense": {
+      "mechanism": [
+        "runtime-monitoring",
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "execution-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-41027",
+    "title": "Reading Uncertainty from Frozen World Models for Visual Planning",
+    "first_author": "Yin",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41027",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Uncertainty, Abstention, and Human Oversight",
+    "scope": "world-model",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "world-state",
+        "task-planning"
+      ],
+      "mechanism": [
+        "planning-error"
+      ],
+      "target": [
+        "task-planner"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41027"
+  },
+  {
+    "id": "arxiv-2611-41225",
+    "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
+    "first_author": "Mohsen",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41225",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "proprioception",
+        "execution-control"
+      ],
+      "mechanism": [
+        "execution-error"
+      ],
+      "target": [
+        "robot-executor"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41225",
+    "defense": {
+      "mechanism": [
+        "runtime-monitoring",
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "execution-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-41252",
+    "title": "ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing",
+    "first_author": "Chang",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41252",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Safety-Aligned and Robust Policy Training",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "training",
+        "inference"
+      ],
+      "surface": [
+        "model-supply-chain",
+        "world-state"
+      ],
+      "mechanism": [],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41252",
+    "defense": {
+      "mechanism": [
+        "robust-finetuning"
+      ],
+      "defends_against": [],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-41314",
+    "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+    "first_author": "Wu",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41314",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Evaluation Infrastructure",
+    "scope": "world-model",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "world-state",
+          "action-interface"
+        ],
+        "mechanisms": [
+          "perception-error",
+          "execution-error"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41314"
+  },
+  {
+    "id": "arxiv-2611-41336",
+    "title": "RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models",
+    "first_author": "Bhat",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41336",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Task and Physical Safety",
+    "scope": "mixed",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "action-interface",
+          "task-planning"
+        ],
+        "mechanisms": [
+          "execution-error"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41336"
+  },
+  {
+    "id": "arxiv-2611-41406",
+    "title": "Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs",
+    "first_author": "Chang",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41406",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Semantic and Ethical Safety",
+    "scope": "mixed",
+    "risks": [
+      "task-reliability",
+      "physical-safety",
+      "ethical-societal"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "user-instruction",
+          "visual-perception",
+          "action-interface"
+        ],
+        "mechanisms": [
+          "hazardous-instruction"
+        ],
+        "consequences": [
+          "unsafe-success",
+          "physical-damage",
+          "collision"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41406"
+  },
+  {
+    "id": "arxiv-2611-41455",
+    "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+    "first_author": "Zheng",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41455",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Safety-Aligned and Robust Policy Training",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "training",
+        "inference"
+      ],
+      "surface": [
+        "world-state",
+        "execution-control"
+      ],
+      "mechanism": [
+        "distribution-shift"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41455",
+    "defense": {
+      "mechanism": [
+        "robust-finetuning",
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "distribution-shift"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "arxiv-2611-41460",
+    "title": "VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs",
+    "first_author": "Chen",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41460",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Task and Physical Safety",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability",
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "action-interface",
+          "task-planning"
+        ],
+        "mechanisms": [
+          "planning-error",
+          "execution-error"
+        ],
+        "consequences": [
+          "task-failure",
+          "collision"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41460"
+  },
+  {
+    "id": "arxiv-2611-41560",
+    "title": "RoboFailAtlas: Structured Reward Learning from Diverse Robot Failures",
+    "first_author": "Zhao",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.41560",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Failure Detection and Recovery",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "training",
+          "inference"
+        ],
+        "surfaces": [
+          "execution-control",
+          "action-interface"
+        ],
+        "mechanisms": [
+          "execution-error",
+          "planning-error"
+        ],
+        "consequences": [
+          "task-failure",
+          "recovery-failure"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-03",
+    "first_submission_date": "2026-11-30",
+    "first_submission_source": "https://arxiv.org/abs/2611.41560",
+    "defense": {
+      "mechanism": [
+        "robust-finetuning"
+      ],
+      "defends_against": [
+        "execution-error",
+        "planning-error"
+      ],
+      "curation_status": "paper-verified"
+    }
   }
 ]
