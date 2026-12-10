@@ -58724,5 +58724,82 @@
     "catalogued_date": "2026-12-10",
     "first_submission_date": "2026-12-09",
     "first_submission_source": "https://arxiv.org/abs/2612.14847"
+  },
+  {
+    "id": "deng-2026-robot-daily-exam",
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "first_author": "Deng et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.15352",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Evaluation Infrastructure",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "world-state",
+          "task-planning",
+          "execution-control"
+        ],
+        "mechanisms": [
+          "execution-error"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-10",
+    "first_submission_date": "2026-12-09",
+    "first_submission_source": "https://arxiv.org/abs/2612.15352"
+  },
+  {
+    "id": "lo-2026-robotarena-infinity-360",
+    "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+    "first_author": "Lo et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.15479",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Evaluation Infrastructure",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "visual-perception",
+          "action-interface"
+        ],
+        "mechanisms": [
+          "distribution-shift"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-10",
+    "first_submission_date": "2026-12-09",
+    "first_submission_source": "https://arxiv.org/abs/2612.15479"
   }
 ]
