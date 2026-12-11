@@ -59394,5 +59394,498 @@
     "catalogued_date": "2026-12-11",
     "first_submission_date": "2026-12-10",
     "first_submission_source": "https://arxiv.org/abs/2612.16633"
+  },
+  {
+    "id": "suo-2026-loopros",
+    "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+    "first_author": "Suo et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.16642",
+    "code_url": "https://loopmaster.ai/loopros/?lang=en",
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "execution-control"
+      ],
+      "mechanism": [
+        "execution-error"
+      ],
+      "target": [
+        "robot-executor"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.16642",
+    "defense": {
+      "mechanism": [
+        "runtime-monitoring",
+        "action-shielding",
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "execution-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "li-2026-alter",
+    "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+    "first_author": "Li et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.16706",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Safety-Aligned and Robust Policy Training",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "training"
+      ],
+      "surface": [
+        "model-supply-chain"
+      ],
+      "mechanism": [],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.16706",
+    "defense": {
+      "mechanism": [],
+      "defends_against": [],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "rogge-2026-fleetclaw",
+    "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+    "first_author": "Rogge et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.16809",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Runtime Monitoring and Guardrails",
+    "scope": "llm-robot",
+    "risks": [],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "task-planning"
+      ],
+      "mechanism": [
+        "planning-error"
+      ],
+      "target": [
+        "task-planner"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.16809",
+    "defense": {
+      "mechanism": [
+        "formal-verification"
+      ],
+      "defends_against": [
+        "planning-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "tang-2026-codescaff",
+    "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+    "first_author": "Tang et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.16912",
+    "code_url": "https://123qwedsa123.github.io/CodeScaff/",
+    "section": "defenses",
+    "subsection": "Failure Detection, Shielding, and Recovery",
+    "scope": "llm-robot",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "world-state",
+        "execution-control"
+      ],
+      "mechanism": [
+        "distribution-shift",
+        "execution-error"
+      ],
+      "target": [
+        "robot-executor"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.16912",
+    "defense": {
+      "mechanism": [
+        "failure-recovery"
+      ],
+      "defends_against": [
+        "distribution-shift",
+        "execution-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "hou-2026-dos-vla",
+    "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+    "first_author": "Hou et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17024",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Safety-Aligned and Robust Policy Training",
+    "scope": "vla",
+    "risks": [
+      "task-reliability",
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "action-interface"
+      ],
+      "mechanism": [
+        "execution-error"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "collision",
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.17024",
+    "defense": {
+      "mechanism": [
+        "action-shielding",
+        "robust-finetuning"
+      ],
+      "defends_against": [
+        "execution-error"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "su-2026-diagnose-before-you-distill",
+    "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+    "first_author": "Su et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17052",
+    "code_url": null,
+    "section": "defenses",
+    "subsection": "Representation Steering and Inference-Time Defense",
+    "scope": "world-model",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "reasoning-representation",
+        "action-interface"
+      ],
+      "mechanism": [],
+      "target": [
+        "action-generation"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.17052",
+    "defense": {
+      "mechanism": [],
+      "defends_against": [],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "yang-2026-driveverse",
+    "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+    "first_author": "Yang et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17071",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Task and Physical Safety",
+    "scope": "autonomous-driving",
+    "risks": [
+      "task-reliability",
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "world-state",
+          "visual-perception"
+        ],
+        "mechanisms": [
+          "distribution-shift"
+        ],
+        "consequences": [
+          "task-failure",
+          "collision"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.17071"
+  },
+  {
+    "id": "momit-2026-l2m-rc",
+    "title": "L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning",
+    "first_author": "Momit et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17077",
+    "code_url": null,
+    "section": "ood-generalization",
+    "subsection": "Action and Spatial Generalization",
+    "scope": "llm-robot",
+    "risks": [],
+    "threat_model": {
+      "kind": "non-adversarial",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "execution-control"
+      ],
+      "mechanism": [
+        "distribution-shift"
+      ],
+      "target": [
+        "robot-executor"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.17077",
+    "defense": {
+      "mechanism": [],
+      "defends_against": [
+        "distribution-shift"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "ji-2026-wm4vla",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "first_author": "Ji et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17132",
+    "code_url": null,
+    "section": "ood-generalization",
+    "subsection": "Reliability-Oriented Policy Refinement",
+    "scope": "vla",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "system-failure",
+      "curation_status": "paper-verified",
+      "lifecycle": [
+        "inference"
+      ],
+      "surface": [
+        "visual-perception",
+        "action-interface"
+      ],
+      "mechanism": [
+        "multimodal-desynchronization"
+      ],
+      "target": [
+        "vla-policy"
+      ],
+      "consequence": [
+        "task-failure"
+      ]
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.17132",
+    "defense": {
+      "mechanism": [],
+      "defends_against": [
+        "multimodal-desynchronization"
+      ],
+      "curation_status": "paper-verified"
+    }
+  },
+  {
+    "id": "chen-2026-physhow",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "first_author": "Chen et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17324",
+    "code_url": "https://physhow.github.io",
+    "section": "benchmarks",
+    "subsection": "Task and Physical Safety",
+    "scope": "mixed",
+    "risks": [
+      "task-reliability",
+      "physical-safety"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "curation_status": "paper-verified",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "world-state",
+          "task-planning",
+          "execution-control"
+        ],
+        "mechanisms": [
+          "planning-error",
+          "execution-error"
+        ],
+        "consequences": [
+          "task-failure",
+          "physical-damage"
+        ]
+      }
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.17324"
+  },
+  {
+    "id": "dai-2026-optic",
+    "title": "What to Follow in In-Context Imitation Learning",
+    "first_author": "Dai et al.",
+    "venue": "arXiv",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.16879",
+    "code_url": null,
+    "section": "benchmarks",
+    "subsection": "Robustness, Uncertainty, and OOD Generalization",
+    "scope": "mixed",
+    "risks": [
+      "task-reliability"
+    ],
+    "threat_model": {
+      "kind": "evaluation",
+      "coverage": {
+        "lifecycles": [
+          "inference"
+        ],
+        "surfaces": [
+          "context-memory-retrieval",
+          "world-state"
+        ],
+        "mechanisms": [
+          "distribution-shift"
+        ],
+        "consequences": [
+          "task-failure"
+        ]
+      },
+      "curation_status": "paper-verified"
+    },
+    "tags": [],
+    "catalogued_date": "2026-12-11",
+    "first_submission_date": "2026-12-10",
+    "first_submission_source": "https://arxiv.org/abs/2612.16879",
+    "defense": {
+      "mechanism": [],
+      "defends_against": [
+        "distribution-shift"
+      ],
+      "curation_status": "paper-verified"
+    }
   }
 ]
